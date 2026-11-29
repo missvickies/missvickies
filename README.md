@@ -1,5 +1,7 @@
-- 👋 Hi there, I'm Vicki (@missvickies)
-- 🗺 I’m currently working on a web application where you can find tiktok reccommended restaurants in Toronto.
-- 👀 I’m interested in full-stack development and data visualizations. 
-- 🌱 Also participating in the Microsoft AI Hackathon - stay tuned
-- ✨ My hobbies are golfing and metal smithing!
+# Hi, I'm Vicki 👋
+
+I got into web development through CSS. These days, I build React tools at Ubisoft La Forge that help player safety researchers annotate gameplay footage, voice clips, and chat.
+
+Lately, I’ve been curious about frontend system design and how browsers render interactive graphics.
+
+[LinkedIn](https://www.linkedin.com/in/missvickies/)
