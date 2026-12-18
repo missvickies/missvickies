@@ -1,7 +1,7 @@
 # Hi, I'm Vicki 👋
 
-I got into web development through CSS. These days, I build React tools at Ubisoft La Forge that help player safety researchers annotate gameplay footage, voice clips, and chat.
+I'm an R&D developer at Ubisoft La Forge, where I build tools that help researchers understand and moderate player interactions across text, voice, and gameplay video.
 
-Lately, I’ve been curious about frontend system design and how browsers render interactive graphics.
+I'm interested in how machine learning systems understand content, how we evaluate their decisions, and how those decisions shape people's experiences online.
 
-[LinkedIn](https://www.linkedin.com/in/missvickies/)
+Currently exploring recommendation systems, responsible AI, and interactive data visualization.
